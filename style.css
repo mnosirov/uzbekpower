@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+    .grain-overlay {
+        background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuB4mmiSlalX4oL6b4ao51XTlaX0V-7cdBiz1KVEDz17cLDx6sHATEsNLT72jeTgDMhyBjrkNe1cYIMeCqQpnA4uUnA2xQXCC9VCcakgV2iqKIGx6OZpJeiAz3CUW46Ib2WPgYkSAZyzRCkJFIeHr_oD943RXKaoxK93u9nxGC3fdyCnH8FZnNyrXaMbXd2Ifhl3mcU1D01ah-jkfOgkQxajnZIJg38cbBAxo3M3n3L2-_2NTq2lBPYiyO-ieKx4nlzHCdki2lxuPPE6);
+        opacity: 0.03;
+        pointer-events: none;
+    }
+    .neo-brutal-shadow {
+        box-shadow: 8px 8px 0 0 rgba(24, 24, 27, 1);
+    }
+    .neo-brutal-shadow-sm {
+        box-shadow: 4px 4px 0 0 rgba(24, 24, 27, 1);
+    }
+}

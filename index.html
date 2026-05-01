@@ -1,0 +1,242 @@
+<!DOCTYPE html><html lang="uz" class="scroll-smooth"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>UZBEK POWER | Sports Nutrition</title>
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/main.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700;800;900&family=Inter:wght@400;500;600&family=Bebas+Neue&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+</head>
+<body class="bg-white text-[#1C1C1E] font-body-md overflow-x-hidden">
+<!-- Grain Texture Overlay -->
+<div class="fixed inset-0 z-[100] grain-overlay"></div>
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-4 md:px-6 py-4 bg-white/95 dark:bg-zinc-950/95 backdrop-blur-sm border-b-2 border-zinc-900 shadow-[4px_4px_0px_0px_rgba(24,24,27,1)]">
+<div class="text-xl md:text-2xl font-black text-zinc-900 dark:text-white uppercase font-['Lexend']">UZBEK POWER</div>
+<nav class="hidden lg:flex gap-8 items-center">
+<a class="nav-link font-['Lexend'] font-black uppercase tracking-tighter pb-1 transition-colors text-amber-500 border-b-2 border-amber-500" href="#mahsulotlar">Mahsulotlar</a>
+<a class="nav-link font-['Lexend'] font-black uppercase tracking-tighter pb-1 transition-colors text-zinc-900 dark:text-zinc-400 border-b-2 border-transparent hover:text-amber-500" href="#nima-uchun">Nima uchun?</a>
+<a class="nav-link font-['Lexend'] font-black uppercase tracking-tighter pb-1 transition-colors text-zinc-900 dark:text-zinc-400 border-b-2 border-transparent hover:text-amber-500" href="#natijalar">Natijalar</a>
+<a class="nav-link font-['Lexend'] font-black uppercase tracking-tighter pb-1 transition-colors text-zinc-900 dark:text-zinc-400 border-b-2 border-transparent hover:text-amber-500" href="#kalkulyator">Kalkulyator</a>
+</nav>
+<div class="flex items-center gap-4">
+    <button class="hidden sm:block bg-[#F59E0B] text-zinc-900 px-4 md:px-6 py-2 font-['Lexend'] font-black uppercase tracking-tighter border-2 border-zinc-900 active:translate-x-1 active:translate-y-1 active:shadow-none transition-all shadow-[2px_2px_0px_0px_rgba(24,24,27,1)]">SOTIB OLISH</button>
+    <button id="mobile-menu-btn" class="lg:hidden block text-zinc-900 dark:text-white p-1">
+        <span class="material-symbols-outlined text-3xl">menu</span>
+    </button>
+</div>
+</header>
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="fixed inset-0 bg-white/95 dark:bg-zinc-950/95 backdrop-blur-md z-40 hidden flex-col items-center justify-center gap-8 pt-20 transition-all">
+    <button id="close-menu-btn" class="absolute top-6 right-6 text-zinc-900 dark:text-white p-1">
+        <span class="material-symbols-outlined text-4xl">close</span>
+    </button>
+    <a class="mobile-nav-link mobile-link font-['Lexend'] font-black text-3xl uppercase tracking-tighter pb-1 text-amber-500 border-b-2 border-amber-500" href="#mahsulotlar">Mahsulotlar</a>
+    <a class="mobile-nav-link mobile-link font-['Lexend'] font-black text-3xl uppercase tracking-tighter pb-1 text-zinc-900 dark:text-zinc-400 border-b-2 border-transparent" href="#nima-uchun">Nima uchun?</a>
+    <a class="mobile-nav-link mobile-link font-['Lexend'] font-black text-3xl uppercase tracking-tighter pb-1 text-zinc-900 dark:text-zinc-400 border-b-2 border-transparent" href="#natijalar">Natijalar</a>
+    <a class="mobile-nav-link mobile-link font-['Lexend'] font-black text-3xl uppercase tracking-tighter pb-1 text-zinc-900 dark:text-zinc-400 border-b-2 border-transparent" href="#kalkulyator">Kalkulyator</a>
+    <button class="mobile-link w-[80%] max-w-sm bg-[#F59E0B] text-zinc-900 px-8 py-4 text-2xl font-['Lexend'] font-black uppercase tracking-tighter border-4 border-zinc-900 mt-4 neo-brutal-shadow">SOTIB OLISH</button>
+</div>
+
+<!-- Hero Section -->
+<section class="relative min-h-screen flex flex-col items-center justify-center pt-28 pb-16 overflow-hidden">
+<div class="container mx-auto px-4 md:px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-6 z-10 text-center lg:text-left">
+<h1 class="font-h1 text-6xl md:text-8xl lg:text-h1 text-zinc-900 mb-4 md:mb-6 uppercase leading-none md:leading-tight">Kuchingizni<br><span class="text-[#f59e0b]">kuchaytiring</span></h1>
+<p class="font-body-lg text-base md:text-body-lg text-zinc-600 mb-8 md:mb-10 max-w-lg mx-auto lg:mx-0">
+    O'zbekistonning eng sara sportchilari tanlovi. Sof energiya, halol tarkib va maksimal natija uchun ishlab chiqilgan.
+</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start w-full px-4 sm:px-0">
+<button class="w-full sm:w-auto bg-[#F59E0B] text-zinc-900 px-6 md:px-10 py-4 md:py-5 text-lg md:text-xl font-['Lexend'] font-black uppercase border-4 border-zinc-900 neo-brutal-shadow active:translate-x-1 active:translate-y-1 active:shadow-none transition-all">
+    HOZIR SOTIB OLING
+</button>
+<button class="w-full sm:w-auto bg-transparent text-zinc-900 px-6 md:px-10 py-4 md:py-5 text-lg md:text-xl font-['Lexend'] font-black uppercase border-4 border-zinc-900 active:bg-zinc-100 transition-all">
+    BATAFSIL
+</button>
+</div>
+</div>
+<div class="lg:col-span-6 relative flex justify-center items-center mt-10 lg:mt-0">
+<div class="absolute w-[120%] h-[120%] bg-[#F59E0B]/10 rotate-12 -z-10 border-2 border-zinc-900 border-dashed"></div>
+<img class="w-full max-w-[280px] sm:max-w-md lg:max-w-lg drop-shadow-[15px_15px_0px_rgba(0,0,0,0.1)] transform hover:scale-105 transition-transform duration-700" alt="Protein jar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBceEtk-Z1ad4MFk26mm4CZafBg0n2LkT95G8gbH3SOL2EkUHb38AIWGaWlNlA7T6g7iWs8vykZYAuIOKKQaLYmMiDIzYsiHok7b6hPZdjoSPg1ZCbO1QzEsYEnNWMplhNi9IYkdONYdxTwf4684NkePbekhnhe-Mr0tyQP3xH_bDBcezyKZoBsY2TWGtEMuG7SbD1Fz-w54Y5DCwzxXyT2vFTu0awLaTUW6cjuqfQPC0gNK_mo8SnRQzeVN8o_d6DS3j2DPBWj9Rvs">
+</div>
+</div>
+</section>
+<!-- Trust Badges -->
+<div class="bg-zinc-900 py-6 md:py-10 border-y-4 border-zinc-900 overflow-x-auto no-scrollbar">
+<div class="flex whitespace-nowrap gap-8 md:gap-12 items-center w-max px-4">
+<span class="text-white font-['Lexend'] font-black text-lg md:text-2xl uppercase tracking-widest opacity-50">HALOL CERTIFIED</span>
+<span class="text-[#F59E0B] font-['Lexend'] font-black text-lg md:text-2xl uppercase tracking-widest">ISO 22000</span>
+<span class="text-white font-['Lexend'] font-black text-lg md:text-2xl uppercase tracking-widest opacity-50">UZBEKISTAN PRIDE</span>
+<span class="text-[#F59E0B] font-['Lexend'] font-black text-lg md:text-2xl uppercase tracking-widest">GMP APPROVED</span>
+<span class="text-white font-['Lexend'] font-black text-lg md:text-2xl uppercase tracking-widest opacity-50">WADA COMPLIANT</span>
+</div>
+</div>
+<!-- Why Us Section -->
+<section id="nima-uchun" class="py-16 md:py-section-padding bg-zinc-50 border-b-4 border-zinc-900">
+<div class="container mx-auto px-4 md:px-6">
+<div class="mb-12 md:mb-20 text-center">
+<span class="text-[#F59E0B] font-label-caps uppercase text-label-caps mb-4 block">Imkoniyatlar</span>
+<h2 class="font-h2 text-4xl md:text-h2 text-zinc-900 uppercase">Nima uchun biz?</h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-gutter">
+<div class="bg-white border-4 border-zinc-900 p-6 md:p-8 neo-brutal-shadow-sm hover:-translate-y-2 transition-transform">
+<span class="material-symbols-outlined text-4xl md:text-5xl text-[#F59E0B] mb-4 md:mb-6" data-icon="verified">verified</span>
+<h3 class="font-['Lexend'] font-bold text-lg md:text-xl uppercase mb-3">Halol sertifikat</h3>
+<p class="text-zinc-600 text-sm md:text-base">Barcha mahsulotlarimiz qat'iy halol standartlari asosida sertifikatlangan.</p>
+</div>
+<div class="bg-white border-4 border-zinc-900 p-6 md:p-8 neo-brutal-shadow-sm hover:-translate-y-2 transition-transform">
+<span class="material-symbols-outlined text-4xl md:text-5xl text-[#F59E0B] mb-4 md:mb-6" data-icon="location_on">location_on</span>
+<h3 class="font-['Lexend'] font-bold text-lg md:text-xl uppercase mb-3">O'zbekistonda ishlab chiqilgan</h3>
+<p class="text-zinc-600 text-sm md:text-base">Mahalliy iqlim va organizm xususiyatlarini hisobga olgan holda tayyorlangan.</p>
+</div>
+<div class="bg-white border-4 border-zinc-900 p-6 md:p-8 neo-brutal-shadow-sm hover:-translate-y-2 transition-transform">
+<span class="material-symbols-outlined text-4xl md:text-5xl text-[#F59E0B] mb-4 md:mb-6" data-icon="fitness_center">fitness_center</span>
+<h3 class="font-['Lexend'] font-bold text-lg md:text-xl uppercase mb-3">30g protein</h3>
+<p class="text-zinc-600 text-sm md:text-base">Har bir porsiyada mushak o'sishi uchun zarur bo'lgan yuqori dozadagi protein.</p>
+</div>
+<div class="bg-white border-4 border-zinc-900 p-6 md:p-8 neo-brutal-shadow-sm hover:-translate-y-2 transition-transform">
+<span class="material-symbols-outlined text-4xl md:text-5xl text-[#F59E0B] mb-4 md:mb-6" data-icon="local_shipping">local_shipping</span>
+<h3 class="font-['Lexend'] font-bold text-lg md:text-xl uppercase mb-3">Tez yetkazib berish</h3>
+<p class="text-zinc-600 text-sm md:text-base">O'zbekiston bo'ylab 24 soat ichida eshigingizgacha yetkazamiz.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Flavor Selector -->
+<section id="mahsulotlar" class="py-16 md:py-section-padding bg-white overflow-hidden">
+<div class="container mx-auto px-4 md:px-6">
+<div class="flex flex-col lg:flex-row gap-10 md:gap-16 items-center">
+<div class="lg:w-1/2 w-full">
+<h2 class="font-h2 text-4xl md:text-h2 text-zinc-900 uppercase mb-6 md:mb-8 text-center lg:text-left">O'z Ta'mingizni <span class="text-[#F59E0B]">Tanlang</span></h2>
+<div class="space-y-4 md:space-y-6">
+<button class="w-full flex items-center justify-between p-4 md:p-6 border-4 border-zinc-900 bg-[#3E2723] text-white neo-brutal-shadow-sm group">
+<span class="font-['Lexend'] font-black text-xl md:text-2xl uppercase">Shokolad</span>
+<span class="bg-[#F59E0B] px-3 py-1 text-zinc-900 text-xs md:text-sm font-bold">BEST SELLER</span>
+</button>
+<button class="w-full flex items-center justify-between p-4 md:p-6 border-4 border-zinc-900 bg-[#FFF9C4] text-zinc-900 hover:neo-brutal-shadow-sm transition-all group">
+<span class="font-['Lexend'] font-black text-xl md:text-2xl uppercase">Vanil</span>
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<button class="w-full flex items-center justify-between p-4 md:p-6 border-4 border-zinc-900 bg-[#F8BBD0] text-zinc-900 hover:neo-brutal-shadow-sm transition-all group">
+<span class="font-['Lexend'] font-black text-xl md:text-2xl uppercase">Qulupnay</span>
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="lg:w-1/2 w-full flex justify-center relative mt-8 lg:mt-0">
+<div class="absolute inset-0 bg-zinc-100 -skew-x-12 -z-10 border-r-4 md:border-r-8 border-zinc-900"></div>
+<img class="w-full max-w-[280px] sm:max-w-sm md:max-w-md transform -rotate-3 hover:rotate-0 transition-transform duration-500" alt="Flavor powder" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4bKZhVXS0Hx6-tSCyDxx1kibfoY9CQDCbpcAUfhJmu5_TNmcL5RMpnu4OOou0IcSklMqXnpBj_LxkM_HTINhMpXL0Ud2URxag0ohmiUzpchUsiLFWn8-AdhRhXirBNSDeq5aNfIzhFJ_PTYAI4GwsjdL5lTRcD5ONFwVinqnJRr0TxrHBjRRutodMxnAb86hC9KAdnWOWQeO8DOup99tXg-ts87gndyNFaRIRv-U0m-YiXWTETpa48_x7fsP2HY6VF39EtTa_oOfr">
+</div>
+</div>
+</div>
+</section>
+<!-- Before/After Gallery -->
+<section id="natijalar" class="py-16 md:py-section-padding bg-zinc-900 text-white">
+<div class="container mx-auto px-4 md:px-6">
+<h2 class="font-h2 text-4xl md:text-h2 text-center uppercase mb-12 md:mb-20">Haqiqiy Natijalar</h2>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
+<div class="relative group">
+<div class="grid grid-cols-2 border-2 md:border-4 border-white">
+<div class="relative overflow-hidden border-r-2 border-white">
+<img class="w-full h-[250px] sm:h-[350px] md:h-[500px] object-cover grayscale brightness-75 group-hover:grayscale-0 transition-all duration-700" alt="Before" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2PAKL3tj_nbj4Hcv-Ko1pkQ-nZpPOW4IdhgAqYtNJNyUhc5asypJhPFlh2BulZ5cUa6sqBSGsFpHrsFopBqSEbNaAtOn2TbBXa-aZxiRJFYiLD2vs4v_0Ztzp9fVfWMaZC0GMaDOlLvlJv9RRFKte28BmHqRiancyG9etJPlhzJRcXC-p2pCjU_vekvlVLseJeFF_WHbmslCdoCT0YLibG2QDqhRBOnQgZenSEJmqCQYdGxtxXAX7alAED-_ioa-W42IupgW1Lkxu">
+<div class="absolute bottom-2 md:bottom-4 left-2 md:left-4 bg-white text-zinc-900 px-2 md:px-4 py-1 text-xs md:text-base font-bold">OLDIN</div>
+</div>
+<div class="relative overflow-hidden">
+<img class="w-full h-[250px] sm:h-[350px] md:h-[500px] object-cover" alt="After" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAs4HsaqruDPnZXaHfvKzBoOieSm6WHx7hg9tWjMLJfA_wmTa-tEywJUC5bqsPEH2nokuFqwHcRL_Qk8tOtpppNU3LJGdUtUIioCOKVF8ZYkH4z3ceSz0rbBmeDWi4hFuzkdqHBBfIlApBznx7eS7LWlK0IPFmlH0lsdYeTweIse6qSKViTpWmAPWTL_BbT3T04KXtTvHR2Epx0ve3YsFE5LCzaXUtjrqmrgiqWeLtGlYxOgm9S-Y6swi9y54ySt1BJePYfWl479w-V">
+<div class="absolute bottom-2 md:bottom-4 left-2 md:left-4 bg-[#F59E0B] text-zinc-900 px-2 md:px-4 py-1 text-xs md:text-base font-bold">KEYIN</div>
+</div>
+</div>
+</div>
+<div class="flex flex-col justify-center space-y-6 md:space-y-8 p-6 md:p-8 border-2 md:border-4 border-white border-dashed">
+<div class="bg-white/10 p-4 md:p-6">
+<h4 class="font-['Lexend'] font-black text-xl md:text-2xl uppercase mb-2">Azamat, 24 yosh</h4>
+<p class="text-zinc-300 md:text-zinc-400 italic text-sm md:text-base">"3 oy davomida Uzbek Power mahsulotlarini iste'mol qildim. Natija kutilganidan a'lo! Energiyam 2 barobar oshdi."</p>
+</div>
+<div class="bg-white/10 p-4 md:p-6">
+<h4 class="font-['Lexend'] font-black text-xl md:text-2xl uppercase mb-2">Rustam, 29 yosh</h4>
+<p class="text-zinc-300 md:text-zinc-400 italic text-sm md:text-base">"Musaffo protein va toza energiya. O'zbekistonda shunday mahsulot borligidan xursandman."</p>
+</div>
+<button class="bg-[#F59E0B] text-zinc-900 w-full px-4 md:px-8 py-3 md:py-4 font-black uppercase text-sm md:text-xl border-4 border-white shadow-[4px_4px_0px_0px_rgba(255,255,255,1)] active:translate-x-1 active:translate-y-1 active:shadow-none transition-all">MEN HAM NATIJAGA ERISHMOQCHIMAN</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Macro Calculator Widget -->
+<section id="kalkulyator" class="py-16 md:py-section-padding bg-[#F59E0B] border-y-4 border-zinc-900">
+<div class="container mx-auto px-4 md:px-6 max-w-4xl">
+<div class="bg-white border-4 md:border-8 border-zinc-900 p-6 md:p-12 neo-brutal-shadow">
+<h2 class="font-h2 text-3xl md:text-h2 text-zinc-900 uppercase mb-6 md:mb-8 text-center">Doza Kalkulyatori</h2>
+<div class="space-y-8 md:space-y-12">
+<div>
+<label class="block font-label-caps text-xs md:text-label-caps text-zinc-900 mb-4 md:mb-6">SIZNING VAZNINGIZ (KG): <span class="text-xl md:text-2xl font-black ml-2 md:ml-4" id="weightVal">75</span></label>
+<input class="w-full h-4 bg-zinc-200 appearance-none cursor-pointer accent-zinc-900 border-2 border-zinc-900" max="150" min="40" type="range" value="75">
+</div>
+<div>
+<label class="block font-label-caps text-xs md:text-label-caps text-zinc-900 mb-4 md:mb-6">MAQSADINGIZ:</label>
+<div id="goal-buttons-container" class="grid grid-cols-1 sm:grid-cols-3 gap-3 md:gap-4">
+<button class="p-3 md:p-4 border-2 md:border-4 border-zinc-900 font-bold uppercase text-sm md:text-base bg-zinc-900 text-white">Mushak massasi</button>
+<button class="p-3 md:p-4 border-2 md:border-4 border-zinc-900 font-bold uppercase text-sm md:text-base hover:bg-zinc-100 transition-colors">Vazn yo'qotish</button>
+<button class="p-3 md:p-4 border-2 md:border-4 border-zinc-900 font-bold uppercase text-sm md:text-base hover:bg-zinc-100 transition-colors">Chidamlilik</button>
+</div>
+</div>
+<div class="bg-zinc-100 p-6 md:p-8 border-4 border-zinc-900 border-dashed flex flex-col items-center text-center">
+<span class="font-label-caps text-xs md:text-sm text-zinc-500 mb-2">TAVSIYA ETILADIGAN DOZA:</span>
+<div id="dose-output" class="text-4xl sm:text-5xl md:text-6xl font-black text-zinc-900 uppercase font-['Lexend'] tracking-tighter">2.5 QOSHIQ</div>
+<span class="text-xs md:text-base text-zinc-600 mt-2 md:mt-4">(Kuniga 2 marta ovqatlanish oralig'ida)</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Bundle Builder -->
+<section class="py-16 md:py-section-padding bg-white">
+<div class="container mx-auto px-4 md:px-6">
+<div class="flex flex-col lg:flex-row items-stretch border-4 md:border-8 border-zinc-900">
+<div class="w-full lg:w-1/2 p-6 sm:p-8 md:p-12 bg-zinc-50 flex flex-col justify-center border-b-4 md:border-b-8 lg:border-b-0 lg:border-r-8 border-zinc-900">
+<div class="bg-[#F59E0B] text-zinc-900 inline-block px-3 md:px-4 py-1 font-black text-xs md:text-sm mb-4 self-start">20% TEJAMKOR</div>
+<h2 class="font-h2 text-3xl md:text-h2 text-zinc-900 uppercase mb-4 md:mb-6">Super To'plam</h2>
+<p class="text-base md:text-body-lg text-zinc-600 mb-6 md:mb-8">
+    3 ta katta upakovka protein (Vanil, Shokolad, Qulupnay) + Bepul Shaker + Bepul yetkazib berish.
+</p>
+<div class="flex flex-row items-baseline gap-3 md:gap-4 mb-8 md:mb-10">
+<span class="text-2xl md:text-4xl font-black text-zinc-900">1,200,000 UZS</span>
+<span class="text-lg md:text-2xl text-zinc-400 line-through">1,500,000 UZS</span>
+</div>
+<button class="w-full md:w-auto bg-[#F59E0B] text-zinc-900 px-6 md:px-10 py-4 md:py-5 text-lg md:text-2xl font-black uppercase border-4 border-zinc-900 neo-brutal-shadow active:translate-x-1 active:translate-y-1 active:shadow-none transition-all text-center">TO'PLAMNI SOTIB OLISH</button>
+</div>
+<div class="w-full lg:w-1/2 relative bg-white overflow-hidden p-6 md:p-12 flex items-center justify-center">
+<img class="w-full max-w-xs md:max-w-full h-auto object-contain" alt="Bundle pack" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAd9MLjeVf-CKtbpOLNJiqzAKjcIkyBg24VDD5p0aX-ids_w1OzGTsft9enNj2l3V7P1OcX2S2qSB5aUuYWTTi8cQKup2OzdM0kzPORAvARtfvFSw77jlG6OJBcHdxM0Q51WrwXGbQv_3QygBWTxq6B89e6Zszag5xJxAHcQ6gbCpl9JmWmHiXpDYdX7ssc20We2rEjAcIJuTgQ-Y5G2eYf5CKgpHWzVDe4PV0_LSfTpume_hz37l5w5i1rFGb67BT4aouuEfY7pI2P">
+</div>
+</div>
+</div>
+</section>
+<!-- WhatsApp CTA -->
+<section class="bg-zinc-900 py-12 md:py-16">
+<div class="container mx-auto px-4 md:px-6 text-center">
+<h2 class="text-white font-h2 text-3xl md:text-h2 uppercase mb-8 md:mb-10">Savollaringiz bormi?</h2>
+<a class="inline-flex items-center justify-center gap-3 md:gap-4 w-full sm:w-auto bg-[#25D366] text-white px-6 md:px-12 py-4 md:py-6 text-lg md:text-3xl font-black uppercase border-4 border-white shadow-[8px_8px_0px_0px_rgba(37,211,102,0.3)] hover:scale-105 transition-all" href="#">
+<span class="material-symbols-outlined text-3xl md:text-5xl" data-icon="chat">chat</span>
+    BIZ BILAN BOG'LANING
+</a>
+<p class="text-zinc-500 mt-6 md:mt-8 font-label-caps text-xs md:text-sm uppercase tracking-widest">MUTAXASSISIMIZ SIZGA YORDAM BERADI</p>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full flex flex-col md:flex-row justify-between items-center text-center md:text-left px-6 md:px-12 py-12 md:py-16 gap-6 md:gap-8 bg-zinc-900 dark:bg-black border-t-4 border-amber-500">
+<div class="flex flex-col gap-3 md:gap-4">
+<div class="text-amber-500 font-black text-xl font-['Lexend']">UZBEK POWER</div>
+<p class="font-['Lexend'] font-bold uppercase text-[10px] md:text-xs tracking-widest text-zinc-400">© 2024 UZBEK POWER NUTRITION. BARCHA HUQUQLAR HIMOYALANGAN.</p>
+</div>
+<div class="flex flex-wrap justify-center md:justify-start gap-4 md:gap-8">
+<a class="font-['Lexend'] font-bold uppercase text-[10px] md:text-xs tracking-widest text-zinc-400 hover:text-amber-500 transition-colors" href="#">Telegram</a>
+<a class="font-['Lexend'] font-bold uppercase text-[10px] md:text-xs tracking-widest text-zinc-400 hover:text-amber-500 transition-colors" href="#">Instagram</a>
+<a class="font-['Lexend'] font-bold uppercase text-[10px] md:text-xs tracking-widest text-zinc-400 hover:text-amber-500 transition-colors" href="#">WhatsApp</a>
+<a class="font-['Lexend'] font-bold uppercase text-[10px] md:text-xs tracking-widest text-zinc-400 hover:text-amber-500 transition-colors" href="#">Bog'lanish</a>
+</div>
+</footer>
+<!-- Fixed WhatsApp FAB for Mobile -->
+<a class="md:hidden fixed bottom-6 right-6 z-[60] bg-[#25D366] text-white p-4 rounded-full border-4 border-zinc-900 shadow-xl active:scale-95 transition-all" href="#">
+<span class="material-symbols-outlined text-3xl" data-icon="chat">chat</span>
+</a>
+
+</body></html>
